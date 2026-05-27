@@ -142,3 +142,6 @@ dmypy.json
 
 # Misc
 .sqlite.cache
+.doc-lint/
+graphify-out/
+docs/sitemap.json
